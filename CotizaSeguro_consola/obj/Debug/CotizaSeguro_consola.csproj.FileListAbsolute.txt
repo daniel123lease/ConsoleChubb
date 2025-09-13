@@ -1,0 +1,7 @@
+C:\Users\Jorge Enriquez\source\repos\CotizaSeguro_consola\CotizaSeguro_consola\bin\Debug\CotizaSeguro_consola.exe.config
+C:\Users\Jorge Enriquez\source\repos\CotizaSeguro_consola\CotizaSeguro_consola\bin\Debug\CotizaSeguro_consola.exe
+C:\Users\Jorge Enriquez\source\repos\CotizaSeguro_consola\CotizaSeguro_consola\bin\Debug\CotizaSeguro_consola.pdb
+C:\Users\Jorge Enriquez\source\repos\CotizaSeguro_consola\CotizaSeguro_consola\obj\Debug\CotizaSeguro_consola.csproj.AssemblyReference.cache
+C:\Users\Jorge Enriquez\source\repos\CotizaSeguro_consola\CotizaSeguro_consola\obj\Debug\CotizaSeguro_consola.csproj.CoreCompileInputs.cache
+C:\Users\Jorge Enriquez\source\repos\CotizaSeguro_consola\CotizaSeguro_consola\obj\Debug\CotizaSeguro_consola.exe
+C:\Users\Jorge Enriquez\source\repos\CotizaSeguro_consola\CotizaSeguro_consola\obj\Debug\CotizaSeguro_consola.pdb

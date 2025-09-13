@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35931.194
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CotizaSeguro_consola", "CotizaSeguro_consola\CotizaSeguro_consola.csproj", "{501AD3BB-BDD9-4193-B7DF-F7B6D059DDDC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{501AD3BB-BDD9-4193-B7DF-F7B6D059DDDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{501AD3BB-BDD9-4193-B7DF-F7B6D059DDDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{501AD3BB-BDD9-4193-B7DF-F7B6D059DDDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{501AD3BB-BDD9-4193-B7DF-F7B6D059DDDC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {56B62253-BDE8-4F24-A270-14ED57B232CC}
+	EndGlobalSection
+EndGlobal
